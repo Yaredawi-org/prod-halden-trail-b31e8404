@@ -2,10 +2,11 @@
   "product_id": "prod-halden-trail-b31e8404",
   "version": "v1",
   "language": "python",
-  "rationale": "Implements the stdio_jsonrpc_v1 protocol required by the harness. Loads the policy configuration at start\u2011up to avoid the previous UnboundLocalError, handles health checks, and processes deliver requests by returning a deterministic handled response. The implementation is deliberately side\u2011effect free (no world calls) to satisfy the test harness while remaining extensible for future rule enforcement.",
+  "rationale": "Enforces refund and loan policies with idempotent operations, approval workflow, and daily overdue checks while preventing duplicate approval requests.",
   "build_command": null,
   "run_command": [
     "/usr/bin/python3",
+    "-u",
     "main.py"
   ],
   "protocol": "stdio_jsonrpc_v1",
