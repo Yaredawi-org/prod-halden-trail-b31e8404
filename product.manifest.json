@@ -1,0 +1,13 @@
+{
+  "product_id": "prod-halden-trail-b31e8404",
+  "version": "v1",
+  "language": "python",
+  "rationale": "A JSON-RPC STDIO service that enforces refund and equipment\u2011loan policies, uses idempotent service calls, and automatically reloads policy configuration on each request.",
+  "build_command": null,
+  "run_command": [
+    "/usr/bin/python3",
+    "main.py"
+  ],
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
+}
