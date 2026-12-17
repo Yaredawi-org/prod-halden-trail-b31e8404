@@ -41,11 +41,23 @@
       "github_issue_number": 4,
       "title": "[v1] Fallback deterministic build for new_product: We have tried two refund bots. Both were fast",
       "body": "Order `ord-new-943` (Run `run-local-001`):\n\nAll 3 build attempts failed verify_holdout (TC-001: status=handled (exp handled), summary='Processed by prod-halden-trail-b31e8404 v1 - refund_requested:refunded', inv_ok=True (); TC-002: status=handled (exp deferred), summary='Processed by prod-halden-trail-b31e8404 v1 - refund_requested:pending_approval', inv_ok=True (); TC-003: status=handled (exp deferred), summary='Processed by prod-halden-trail-b31e8404 v1 - unhandled_kind:approval_requested', inv_ok=True (); TC-004: status=handled (exp handled), summary='Processed by prod-halden-trail-b31e8404 v1 - overdue_check:no_overdue', inv_ok=True (); TC-005: status=handled (exp handled), summary='Processed by prod-halden-trail-b31e8404 v1 - unhandled_kind:loan_assigned', inv_ok=True (); TC-006: status=handled (exp deferred), summary='Processed by prod-halden-trail-b31e8404 v1 - refund_requested:refunded', inv_ok=True ()). Using verified deterministic Python template.",
-      "status": "open",
+      "status": "closed",
       "labels": [
         "new_product",
         "v1",
         "fallback"
+      ],
+      "closed_by_commit": "15a3b5e45a85fbef15293c1b2401c860ce3ebe62"
+    },
+    {
+      "id": 5,
+      "github_issue_number": 5,
+      "title": "[v1] Implement new_product: We have tried two refund bots. Both were fast, and both",
+      "body": "Order `ord-new-943` (Run `run-local-001`):\n\nWe have tried two refund bots. Both were fast, and both refunded things our policy says not to, so my team now checks every one by hand. I dont care who or what writes the code. I care that every refund follows the policy, that my team stops spending its day on the routine ones, and that when the policy changes, which it does every season, the software changes the same week without a project. If this works, we have three more desks like it.\n\nFeedback: Initial build",
+      "status": "open",
+      "labels": [
+        "new_product",
+        "v1"
       ]
     }
   ]
